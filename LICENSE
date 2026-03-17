@@ -1,0 +1,73 @@
+CERN Open Hardware Licence Version 2 - Strongly Reciprocal
+
+Preamble
+
+CERN has developed this licence to promote collaboration among
+hardware designers and to provide a legal tool which supports the
+freedom to use, study, modify, share and distribute hardware designs
+and products based on those designs.
+
+This licence is designed for use with hardware design documentation,
+and the manufacture and distribution of products. The licence is
+copyright-based, and intended for use on documentation, such as
+schematics, layouts, circuit board designs, CAD files, and related
+materials.
+
+In this licence:
+
+1. The "Licensed Material" means the documentation and other material
+available under this licence.
+2. The "Documentation" means the Licensed Material, in whole or in
+part, that describes a product and allows it to be studied, modified,
+manufactured or distributed.
+3. The "Product" means any device, component, or thing created or made
+using the Documentation or any modified version of the Documentation.
+4. "Source Location" means a location where the complete corresponding
+Documentation can be found.
+
+This licence grants you the right to use, study, modify, share and
+distribute the Licensed Material and Products subject to the following
+conditions:
+
+1. You may reproduce and distribute the Licensed Material in whole or
+in part, provided that you include this licence and preserve all
+copyright, licence, attribution and disclaimer notices.
+2. You may modify the Licensed Material and distribute your modified
+version, provided that:
+   a. you clearly indicate that you have modified the material;
+   b. you provide the complete corresponding Documentation for your
+   modified version under the same licence;
+   c. you preserve all copyright, licence, attribution and disclaimer
+   notices.
+3. If you manufacture or distribute Products, you must make available
+the complete corresponding Documentation, including your modifications,
+under this same licence.
+4. This licence is granted royalty-free and non-exclusive.
+
+Disclaimer
+
+The Licensed Material is provided "as is" and without warranties or
+conditions of any kind, express or implied, including without
+limitation warranties of merchantability, fitness for a particular
+purpose, title and non-infringement. In no event shall the authors or
+copyright holders be liable for any claim, damages or other liability,
+whether in an action of contract, tort or otherwise, arising from, out
+of or in connection with the Licensed Material or the use or other
+dealings in the Licensed Material.
+
+How to Apply This Licence
+
+Attach the following notice to the Licensed Material:
+
+Copyright (C) 2026 Shirllen
+
+This source describes Open Hardware and is licensed under the CERN-OHL-S
+v2. You may redistribute and modify this source and make products using
+it under the terms of the CERN-OHL-S v2.
+
+This source is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY,
+INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A
+PARTICULAR PURPOSE. Please see the CERN-OHL-S v2 for applicable
+conditions.
+
+Source location: this repository.
